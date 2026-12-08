@@ -294,6 +294,7 @@ Thank you to everyone who has made the radar better:
 - [@onkarrishabh](https://github.com/onkarrishabh): the Hindi translation of chapter 2, which completes the Hindi guide ([#777](https://github.com/TanbirRamim/open-source-radar/pull/777))
 - [@marcelobregoli](https://github.com/marcelobregoli): tests for the UTC clock helper ([#778](https://github.com/TanbirRamim/open-source-radar/pull/778))
 - [@suirindo](https://github.com/suirindo): keeping keyboard focus in place after hiding a project ([#782](https://github.com/TanbirRamim/open-source-radar/pull/782))
+- [@KiranSinha872](https://github.com/KiranSinha872): a link to the stats page in the site footer ([#794](https://github.com/TanbirRamim/open-source-radar/pull/794))
 
 Your name goes here with your first merged pull request. And if the radar helped you, please give it a star: it's the simplest way to help other newcomers find it.
 
